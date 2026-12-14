@@ -1,63 +1,62 @@
-<h1 align="center">Hi there!,
-I'm Everton Fernandes </h1>
-<h3 align="center">A Software Engineering Manager working from Brazil </h3>
+<h1 align="center">Hi, I'm Everton Fernandes 👋</h1>
 
-#### Bio
-- ⚙️ I use daily: `.ts`, `.tsx`, `.html`, `.css`
-- 🌍 I'm mostly active within the **JS Community**
-- 🌱 Learning all about **Typescript**
-- 💪🏻 Strong knowloge on Backend development and Software development in General.
+<p align="center">
+  <b>Software Engineering Manager</b> from Brazil 🇧🇷 · TypeScript at heart, Go on the side, Linux on the desk.
+</p>
 
-#### Learning
+<p align="center">
+  <a href="https://everton.place"><img src="https://img.shields.io/badge/everton.place-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/evertonfrnds/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/evertonbez"><img src="https://komarev.com/ghpvc/?username=evertonbez&style=for-the-badge&color=7aa2f7&label=profile+views" alt="Profile views" /></a>
+</p>
 
-- 🧑‍💻 I'm currently learning `NodeJS, Golang on Backend Development`.
-- ☁️ IaC using [Terraform](https://www.terraform.io/) + [AWS](https://aws.amazon.com/)
-- 👨‍💻 Open source project [Pomme.Js](https://github.com/evertonbzr/pommejs)
+---
 
+### 🧭 About me
 
-#### Connect with Me
-&nbsp; &nbsp; &nbsp;
-[![LINKEDIN](https://img.shields.io/badge/Linkedin-black?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/evertonfrnds/)
+- 🧑‍💼 I lead engineering teams and still love shipping code myself.
+- ⚙️ Day to day: **TypeScript**, **Node.js**, **Next.js**, and **Go** for backend services.
+- 🏗️ Interested in distributed systems, event-driven architecture, and infrastructure as code (**Terraform + AWS**).
+- 🐧 I run **Fedora + Hyprland** and build my own desktop: [pomme](https://github.com/evertonbez/pomme).
+- ✍️ More about me at [everton.place](https://everton.place).
 
-### Main Stack
-<br />
-<div align="center">  
-<a href="https://nodejs.org/en/" target="_blank"><img style="marging 10px" src="https://nodejs.org/static/images/logo.svg" alt="NodeJS" height="40" /></a> &nbsp;
-<a href="https://go.dev/" target="_black"><img style="marging 10px" src="https://go.dev/images/go-logo-white.svg" alt="GoLang" height="40"/></a> &nbsp;
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="40" /></a> &nbsp; 
-<a href="https://nextjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nextjs.png" alt="NextJS" height="40" /></a> &nbsp;
-<br />
-</div>
-<br/>
+### 🚀 Featured projects
 
-<div align="center">  
-    <p>
-        <img src="https://img.shields.io/badge/-Github-181717?style=flat-square&logo=GitHub&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-Git-F44D27?style=flat-square&logo=Git&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=NPM&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-Express-purple?style=flat-square&logo=express&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-Gin-blue?style=flat-square&logo=gin&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-GraphQL-violet?style=flat-square&logo=GraphQL&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-Fiber-lightblue?style=flat-square&logo=fiber&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-Apache-D22128?style=flat-square&logo=Apache&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-Trello-0079BF?style=flat-square&logo=Trello&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-Slack-E01563?style=flat-square&logo=Slack&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-FIGMA-FA6400?style=flat-square&logo=figma&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-MySQL-F29111?style=flat-square&logo=MySQL&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-MongoDB-green?style=flat-square&logo=mongodb&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-Insomnia-5849BE?style=flat-square&logo=Insomnia&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-Notion-000000?style=flat-square&logo=Notion&logoColor=white"/><br/>
-        <img src="https://img.shields.io/badge/-ESLint-4B32C3?style=flat-square&logo=ESLint&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-Debian-A80030?style=flat-square&logo=Debian&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-Amazon AWS-232F3E?style=flat&logo=amazonaws&logoColor=white"/>
-        <img src="https://img.shields.io/badge/-GithubActions-222F29?style=flat-square&logo=github&logoColor=white"/>
-    </p>
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/evertonbez/pomme">🍎 pomme</a></h4>
+      <p>Hyprland on Fedora with the Omarchy 4 desktop (Quickshell bar, menu, lock screen, 24 themes), installed with <code>dnf</code>. One command to set it up.</p>
+      <img src="https://img.shields.io/badge/QML-41CD52?style=flat-square&logo=qt&logoColor=white" />
+      <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+      <img src="https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/evertonbez/event-driven-kafka">📨 event-driven-kafka</a></h4>
+      <p>A hands-on demo of event-driven architecture: microservices talking asynchronously through Apache Kafka.</p>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
+### 🛠️ Tech stack
 
-<hr>
-    <div style="display: flex; flex-direction: row;" align="center">
-     <img class="img" width="420"  src="https://github-readme-stats.vercel.app/api?username=evertonbzr&show_icons=true&theme=tokyonight" />
-     <img class="img" width="420"  src="https://streak-stats.demolab.com/?user=evertonbzr&theme=tokyonight" />
-    </div>
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,nextjs,react,go,graphql&theme=dark" alt="Languages and frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=aws,terraform,docker,kafka,mysql,mongodb&theme=dark" alt="Infrastructure and data" /><br/>
+  <img src="https://skillicons.dev/icons?i=linux,fedora,bash,git,githubactions,figma&theme=dark" alt="Tools" />
+</p>
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=evertonbez&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=evertonbez&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=evertonbez&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Top languages" />
+</p>
+
+<p align="center"><i>Thanks for stopping by! ✨</i></p>
